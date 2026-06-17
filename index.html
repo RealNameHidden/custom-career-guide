@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manya's Career Adventure: AME vs CS vs AI</title>
+  <meta name="description" content="A fun and interactive career advisor app designed for Manya to explore AME, Computer Science, and Artificial Intelligence for her engineering studies.">
+  
+  <!-- Playful Rounded Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styling Sheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="cartoon-grid-bg"></div>
+
+  <div class="app-container">
+    <!-- Header Section -->
+    <header class="app-header">
+      <div class="logo-area">
+        <span class="logo-emoji">🚀</span>
+        <h1 class="logo-text">Manya's Career <span class="text-highlight">Adventure!</span></h1>
+      </div>
+      <p class="subtitle">A Super-Friendly Guide to Aircraft Maintenance, Computer Science, and AI</p>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="app-nav" aria-label="Main navigation">
+      <button class="nav-tab active" id="tab-btn-overview" data-target="section-overview" role="tab" aria-selected="true">
+        <span class="tab-emoji">📚</span>
+        Course Comparison
+      </button>
+      <button class="nav-tab" id="tab-btn-math-science" data-target="section-math-science" role="tab" aria-selected="false">
+        <span class="tab-emoji">📐</span>
+        Math & Science Meter
+      </button>
+      <button class="nav-tab" id="tab-btn-timeline" data-target="section-timeline" role="tab" aria-selected="false">
+        <span class="tab-emoji">⏰</span>
+        Day in the Life
+      </button>
+      <button class="nav-tab" id="tab-btn-abroad" data-target="section-abroad" role="tab" aria-selected="false">
+        <span class="tab-emoji">🌍</span>
+        Salaries & Going Abroad
+      </button>
+      <button class="nav-tab" id="tab-btn-quiz" data-target="section-quiz" role="tab" aria-selected="false">
+        <span class="tab-emoji">🎯</span>
+        Career Matchmaker Quiz
+      </button>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="app-main">
+      
+      <!-- SECTION 1: Course Matrix -->
+      <section id="section-overview" class="content-section active" role="tabpanel">
+        <div class="section-header">
+          <h2>Three Awesome Engineering Paths 🌟</h2>
+          <p>Let's look at the basic differences in studies, qualifications, and future opportunities in India.</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- AME Card -->
+          <div class="career-card card-ame">
+            <div class="career-card-header">
+              <div class="career-badge badge-ame">
+                <span>✈️ Aircraft maintenance</span>
+              </div>
+              <h3>Aircraft Maintenance</h3>
+            </div>
+            <div class="career-card-body">
+              <p class="description">All about keeping passenger jets and helicopters safe and ready to fly! In India, you can study Aeronautical Engineering in college or do a dedicated licensing course approved by the <strong>DGCA</strong>.</p>
+              <div class="bullet-list">
+                <div class="bullet-item">
+                  <span class="bullet-title">Primary Focus:</span>
+                  <span>Jet engines, wings, flight cabins, electrical wires, and structural testing.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Indian Path:</span>
+                  <span>4-year B.Tech in Aeronautical Engineering or an AME Training School program while passing DGCA licensing modules.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Top Workplaces:</span>
+                  <span>Air India, Indigo, SpiceJet, airport hangars, and flight manufacturing companies.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Best For People Who:</span>
+                  <span>Love physical machinery, like working with tools, and care deeply about passenger safety.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CS Card -->
+          <div class="career-card card-cs">
+            <div class="career-card-header">
+              <div class="career-badge badge-cs">
+                <span>💻 Software Engineer</span>
+              </div>
+              <h3>Computer Science</h3>
+            </div>
+            <div class="career-card-body">
+              <p class="description">All about how computers calculate and how to build software apps! It is the most popular engineering course in India, giving you broad access to general programming roles.</p>
+              <div class="bullet-list">
+                <div class="bullet-item">
+                  <span class="bullet-title">Primary Focus:</span>
+                  <span>Building mobile apps, websites, databases, search algorithms, and operating networks.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Indian Path:</span>
+                  <span>4-year B.Tech or BE in Computer Science (CSE) or Information Technology (IT).</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Top Workplaces:</span>
+                  <span>Tech companies (Google, Microsoft, Amazon), finance firms, startups, and IT agencies.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Best For People Who:</span>
+                  <span>Love logical riddles, enjoy building games or web tools, and prefer a flexible desk or WFH workspace.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Card -->
+          <div class="career-card card-ai">
+            <div class="career-card-header">
+              <div class="career-badge badge-ai">
+                <span>🤖 AI Specialist</span>
+              </div>
+              <h3>Artificial Intelligence</h3>
+            </div>
+            <div class="career-card-body">
+              <p class="description">All about teaching computers to learn, think, and make decisions on their own. It is a specialized branch of computer science that is heavily data-driven and statistical.</p>
+              <div class="bullet-list">
+                <div class="bullet-item">
+                  <span class="bullet-title">Primary Focus:</span>
+                  <span>Machine learning, neural networks, computer vision (eyes for robots), and text generation.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Indian Path:</span>
+                  <span>B.Tech in Artificial Intelligence & Data Science (AI & DS) or CS with AI specialization.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Top Workplaces:</span>
+                  <span>Research labs, high-tech firms, automated factories, and smart-software startups.</span>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-title">Best For People Who:</span>
+                  <span>Love advanced math, enjoy analyzing charts, and are interested in predicting trends.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: Math & Science Intensity -->
+      <section id="section-math-science" class="content-section" role="tabpanel">
+        <div class="section-header">
+          <h2>Subject Footprint: What will you study? 📊</h2>
+          <p>Compare the amount of science, mathematics, and practical labs you'll experience in college.</p>
+        </div>
+
+        <div class="math-science-layout">
+          <!-- Left: Selection & Breakdown -->
+          <div class="chart-selection-panel">
+            <div class="custom-card selection-card">
+              <h3>Choose a Course</h3>
+              <p class="card-hint">Click a course button below to see the subjects and study distribution.</p>
+              <div class="vertical-tabs" role="tablist">
+                <button class="v-tab-btn active" id="v-tab-ame" data-course="ame" role="tab" aria-selected="true">
+                  <span class="btn-emoji">✈️</span>
+                  <span>Aircraft Maintenance (AME)</span>
+                </button>
+                <button class="v-tab-btn" id="v-tab-cs" data-course="cs" role="tab" aria-selected="false">
+                  <span class="btn-emoji">💻</span>
+                  <span>Computer Science (CS)</span>
+                </button>
+                <button class="v-tab-btn" id="v-tab-ai" data-course="ai" role="tab" aria-selected="false">
+                  <span class="btn-emoji">🤖</span>
+                  <span>Artificial Intelligence (AI)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Subject Details Card -->
+            <div class="custom-card details-card">
+              <h3 id="details-course-title">Aircraft Maintenance</h3>
+              <div id="details-course-content" class="course-text-details">
+                <!-- Dynamic Content Loaded Here -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Visual Meters -->
+          <div class="chart-meters-panel">
+            <div class="custom-card meters-card">
+              <h3 class="panel-title">Curriculum Mix Indicator</h3>
+              <div class="intensity-meters-container">
+                
+                <!-- Math Meter -->
+                <div class="meter-block">
+                  <div class="meter-header">
+                    <span class="meter-name">🧮 Mathematics Level</span>
+                    <span class="meter-val" id="val-math">7 / 10</span>
+                  </div>
+                  <div class="meter-bar-track">
+                    <div class="meter-bar-fill fill-math" id="bar-math" style="width: 70%"></div>
+                  </div>
+                  <p class="meter-desc" id="desc-math">Calculating forces, fluid speed, and basic machinery limits.</p>
+                </div>
+
+                <!-- Physics/Sci Meter -->
+                <div class="meter-block">
+                  <div class="meter-header">
+                    <span class="meter-name">🌀 Physics & Mechanics</span>
+                    <span class="meter-val" id="val-physics">9 / 10</span>
+                  </div>
+                  <div class="meter-bar-track">
+                    <div class="meter-bar-fill fill-physics" id="bar-physics" style="width: 90%"></div>
+                  </div>
+                  <p class="meter-desc" id="desc-physics">Aerodynamics, gas heat, and turbine propulsion. Very heavy!</p>
+                </div>
+
+                <!-- Chemistry/Materials Meter -->
+                <div class="meter-block">
+                  <div class="meter-header">
+                    <span class="meter-name">🧪 Chemistry & Materials</span>
+                    <span class="meter-val" id="val-chemistry">5 / 10</span>
+                  </div>
+                  <div class="meter-bar-track">
+                    <div class="meter-bar-fill fill-chemistry" id="bar-chemistry" style="width: 50%"></div>
+                  </div>
+                  <p class="meter-desc" id="desc-chemistry">Learning about strong metals, carbon materials, and jet fuels.</p>
+                </div>
+
+                <!-- Practical/Lab Meter -->
+                <div class="meter-block">
+                  <div class="meter-header">
+                    <span class="meter-name">🛠️ Hands-on Workshops</span>
+                    <span class="meter-val" id="val-lab">10 / 10</span>
+                  </div>
+                  <div class="meter-bar-track">
+                    <div class="meter-bar-fill fill-lab" id="bar-lab" style="width: 100%"></div>
+                  </div>
+                  <p class="meter-desc" id="desc-lab">Physical practice on wings, checking engine wires, and taking apart gears.</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Day in the Life -->
+      <section id="section-timeline" class="content-section" role="tabpanel">
+        <div class="section-header">
+          <h2>A Day in the Life (Post-College) ⏰</h2>
+          <p>Imagine you have graduated and got a job. What does a typical day look like in simple terms?</p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Course Selection for Timeline -->
+          <div class="timeline-nav-bar">
+            <button class="timeline-nav-btn active btn-timeline-ame" id="timeline-sel-ame" data-career="ame">
+              ✈️ Aircraft Maintenance Engineer
+            </button>
+            <button class="timeline-nav-btn btn-timeline-cs" id="timeline-sel-cs" data-career="cs">
+              💻 Software Engineer (CS)
+            </button>
+            <button class="timeline-nav-btn btn-timeline-ai" id="timeline-sel-ai" data-career="ai">
+              🤖 Machine Learning Engineer (AI)
+            </button>
+          </div>
+
+          <!-- Main Timeline View -->
+          <div class="timeline-body-wrapper">
+            <!-- Left side: The hour selector buttons -->
+            <div class="time-hours-selector">
+              <button class="hour-btn active" data-hour="morning">
+                <span class="hour-time">09:00 AM</span>
+                <span class="hour-label">Kickoff Sync</span>
+              </button>
+              <button class="hour-btn" data-hour="midday">
+                <span class="hour-time">11:30 AM</span>
+                <span class="hour-label">Deep Focus</span>
+              </button>
+              <button class="hour-btn" data-hour="lunch">
+                <span class="hour-time">01:30 PM</span>
+                <span class="hour-label">Collaboration</span>
+              </button>
+              <button class="hour-btn" data-hour="afternoon">
+                <span class="hour-time">03:30 PM</span>
+                <span class="hour-label">Troubleshooting</span>
+              </button>
+              <button class="hour-btn" data-hour="evening">
+                <span class="hour-time">05:30 PM</span>
+                <span class="hour-label">Wrap & Signoff</span>
+              </button>
+            </div>
+
+            <!-- Right side: Content for selected career + hour -->
+            <div class="time-content-display card-glass-glow" id="timeline-display-card">
+              <div class="display-header">
+                <div class="time-badge" id="display-time-label">09:00 AM</div>
+                <div class="vibe-indicator">
+                  <span>Vibe Check:</span>
+                  <span class="vibe-emoji" id="display-vibe-emoji">☕</span>
+                  <span class="vibe-text" id="display-vibe-text">Safety First!</span>
+                </div>
+              </div>
+              
+              <h3 id="display-task-title">Shift Handover & Safety Briefing</h3>
+              
+              <div class="display-details">
+                <div class="detail-block">
+                  <span class="detail-label">📍 Where I am:</span>
+                  <p id="display-location">Active Airport Hangar / Runway</p>
+                </div>
+                <div class="detail-block">
+                  <span class="detail-label">📋 What I'm doing in plain terms:</span>
+                  <p id="display-action">Reviewing logs from the night shift...</p>
+                </div>
+                <div class="detail-block">
+                  <span class="detail-label">🎒 What is in my hands / desk:</span>
+                  <p id="display-tools">Tech logbook, wrenches, checklist clipboard...</p>
+                </div>
+              </div>
+
+              <div class="critical-note-box" id="display-note-box">
+                <strong>💡 Real Talk:</strong> <span id="display-insight">Safety is absolute...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Abroad & Salaries -->
+      <section id="section-abroad" class="content-section" role="tabpanel">
+        <div class="section-header">
+          <h2>Salaries & Going Abroad 🌍</h2>
+          <p>Let's talk money and check how easy it is to travel, study, or work outside India!</p>
+        </div>
+
+        <!-- Economic Pay Scales in India Table -->
+        <div class="custom-card salary-section-card">
+          <h3 class="panel-subtitle">💰 Pocket Guide: Indian Pay Scales</h3>
+          <p class="panel-subtext">How much do these careers pay in India at different stages of life?</p>
+          
+          <div class="table-wrapper">
+            <table class="brutalist-table">
+              <thead>
+                <tr>
+                  <th>Career Stage</th>
+                  <th class="col-cs">Computer Science & AI</th>
+                  <th class="col-ame">Aircraft Maintenance (AME)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="stage-name">🆕 Starting Out (Junior)</td>
+                  <td class="val-cs"><strong>₹4 Lakhs – ₹12+ Lakhs</strong> / year<br><small>Premium product companies scale much higher!</small></td>
+                  <td class="val-ame"><strong>₹3 Lakhs – ₹6 Lakhs</strong> / year<br><small>Starts as modest stipends during licensing phases.</small></td>
+                </tr>
+                <tr>
+                  <td class="stage-name">📈 Mid-Career (5-10 Yrs)</td>
+                  <td class="val-cs"><strong>₹15 Lakhs – ₹35+ Lakhs</strong> / year<br><small>Big jumps by learning Cloud, data pipelines, & system scaling.</small></td>
+                  <td class="val-ame"><strong>₹12 Lakhs – ₹25 Lakhs</strong> / year<br><small>Unlocked strictly after passing DGCA module exams.</small></td>
+                </tr>
+                <tr>
+                  <td class="stage-name">👑 Long-Term Limit</td>
+                  <td class="val-cs"><strong>Extremely High Ceiling</strong><br><small>Driven by global roles and specialized coding expertise.</small></td>
+                  <td class="val-ame"><strong>Stable & Bounded</strong><br><small>Bound by structured airline salary grids and matrices.</small></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Abroad Mobility side-by-side -->
+        <div class="abroad-cards-grid">
+          <!-- CS/AI Abroad Card -->
+          <div class="abroad-card cs-abroad">
+            <div class="abroad-badge cs-abroad-badge">💻 Tech Mobility</div>
+            <h3>CS & AI Abroad Opportunities</h3>
+            <div class="abroad-bullet-list">
+              <div class="abroad-bullet">
+                <strong>🌍 Travel Freedom:</strong> Excellent! An Indian CS degree is recognized fluidly across international borders. No license conversions are needed.
+              </div>
+              <div class="abroad-bullet">
+                <strong>🎓 Masters (MS) Options:</strong> Enormous funding. Massive options in US, Germany, Canada, Ireland, and UK for MS programs in Data Science, Computing, and AI.
+              </div>
+              <div class="abroad-bullet">
+                <strong>🛂 Work Visas:</strong> Tech skills are the baseline for skilled talent visas (H-1B in US, EU Blue Cards, Canada Express Entry) due to software developer shortages globally.
+              </div>
+            </div>
+          </div>
+
+          <!-- AME Abroad Card -->
+          <div class="abroad-card ame-abroad">
+            <div class="abroad-badge ame-abroad-badge">✈️ Aviation Mobility</div>
+            <h3>AME Abroad Opportunities</h3>
+            <div class="abroad-bullet-list">
+              <div class="abroad-bullet">
+                <strong>🌍 Travel Freedom:</strong> Complex. Aviation safety licenses are strictly bound to local zones. A DGCA (India) license does NOT automatically let you sign off planes in the US (FAA) or Europe (EASA) without formal conversion exams.
+              </div>
+              <div class="abroad-bullet">
+                <strong>🎓 Masters (MS) Options:</strong> Specific pathways exist, such as MS in Aerospace Engineering, Aviation Systems Reliability, or Hangar Management.
+              </div>
+              <div class="abroad-bullet">
+                <strong>🛂 Work Visas:</strong> Visas for repair engineers face high hurdles. Airports require strict national security clearance, and local flight regulators prefer domestic workers.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Convergence Strategy -->
+        <div class="custom-card convergence-card">
+          <div class="convergence-header">
+            <span class="bulb-icon">💡</span>
+            <h3>Manya's Secret Strategy: The Hybrid Route!</h3>
+          </div>
+          <p class="convergence-desc">
+            <strong>What if Manya is absolutely fascinated by airplanes, but also wants the high salaries and easy travel of Computer Science?</strong>
+          </p>
+          <div class="convergence-solution">
+            <p>She should consider a hybrid focus: <strong>Data Science & AI applied to Aerospace Engineering</strong>!</p>
+            <p>Aviation is undergoing a massive shift toward <strong>AI-driven Predictive Maintenance</strong>. Instead of fixing planes after they break, airlines read real-time sensor streams from jet engines using AI models to solve issues weeks before they happen.</p>
+            <p>By studying CS/AI in college, Manya can write critical flight software and model pipelines for aviation giants like <strong>Airbus, Boeing, or NASA</strong>, enjoying global visa sponsorship and software salaries, while keeping the flexibility to pivot to finance or health tech if her interests shift later!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: Career Quiz -->
+      <section id="section-quiz" class="content-section" role="tabpanel">
+        <div class="section-header">
+          <h2>Manya's Career Matchmaker Quiz 🚀</h2>
+          <p>Answer these 5 simple questions to see which path fits your personality and preferences best!</p>
+        </div>
+
+        <div class="quiz-container">
+          
+          <!-- Quiz Box -->
+          <div class="custom-card quiz-card" id="quiz-flow-box">
+            <!-- Progress Bar -->
+            <div class="quiz-progress-container">
+              <div class="quiz-progress-bar" id="quiz-progress" style="width: 20%"></div>
+            </div>
+            
+            <div class="quiz-question-wrapper">
+              <span class="question-number" id="quiz-q-num">Question 1 of 5</span>
+              <h3 class="question-title" id="quiz-q-text">Where would you feel most energized working?</h3>
+              
+              <div class="quiz-options" id="quiz-options-container">
+                <!-- Options injected dynamically by JS -->
+              </div>
+            </div>
+
+            <div class="quiz-footer">
+              <button class="action-btn" id="quiz-prev-btn" style="visibility: hidden;">Back</button>
+              <button class="action-btn" id="quiz-next-btn" disabled>Next Question</button>
+            </div>
+          </div>
+
+          <!-- Results Box (Initially Hidden) -->
+          <div class="custom-card results-card" id="quiz-results-box" style="display: none;">
+            <div class="results-header">
+              <span class="congrats-emoji">🏆</span>
+              <h2>Your Custom Career Match Results!</h2>
+              <p>Manya, here is how you score against these three exciting fields:</p>
+            </div>
+
+            <div class="results-charts">
+              <!-- AME Match Bar -->
+              <div class="result-bar-group">
+                <div class="result-bar-label">
+                  <span class="career-name">✈️ Aircraft Maintenance / Aero</span>
+                  <span class="match-pct" id="result-pct-ame">0%</span>
+                </div>
+                <div class="result-bar-track">
+                  <div class="result-bar-fill fill-ame" id="result-fill-ame" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <!-- CS Match Bar -->
+              <div class="result-bar-group">
+                <div class="result-bar-label">
+                  <span class="career-name">💻 Computer Science (Software)</span>
+                  <span class="match-pct" id="result-pct-cs">0%</span>
+                </div>
+                <div class="result-bar-track">
+                  <div class="result-bar-fill fill-cs" id="result-fill-cs" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <!-- AI Match Bar -->
+              <div class="result-bar-group">
+                <div class="result-bar-label">
+                  <span class="career-name">🤖 Artificial Intelligence (AI)</span>
+                  <span class="match-pct" id="result-pct-ai">0%</span>
+                </div>
+                <div class="result-bar-track">
+                  <div class="result-bar-fill fill-ai" id="result-fill-ai" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dynamic Recommendation Text -->
+            <div class="recommendation-text-box" id="result-rec-text">
+              <!-- Injected by JS -->
+            </div>
+
+            <div class="results-footer">
+              <button class="action-btn restart-btn" id="quiz-restart-btn">Try Again! 🔄</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>Custom career guide built for Manya with love ❤️ | Built by Dheeraj 🚀</p>
+      <p class="copyright">&copy; 2026 Manya's Engineering Journey</p>
+    </footer>
+  </div>
+
+  <!-- Javascript File -->
+  <script src="index.js"></script>
+</body>
+</html>
